@@ -2,7 +2,7 @@ const { copyFileSync, existsSync, mkdirSync, rmSync } = require('node:fs');
 const { join } = require('node:path');
 
 const outputDirectory = join(__dirname, '.next');
-const siteFiles = ['index.html', 'styles.css', 'translations.json', 'icon.png'];
+const siteFiles = ['index.html', 'styles.css', 'translations.json', 'icon.png', 'favicon.ico'];
 
 rmSync(outputDirectory, { recursive: true, force: true });
 mkdirSync(outputDirectory, { recursive: true });
